@@ -1,2 +1,0 @@
-# Dự án LTM11 - Game Caro Online (Nhóm 10)
-# Phần lõi chỉ sử dụng thư viện chuẩn của Python >= 3.12 (không cần cài thêm gói ngoài).
